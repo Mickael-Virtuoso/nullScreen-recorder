@@ -7,7 +7,7 @@
 - [x] Criar repositório no GitHub
 - [x] Organizar o monorepo em `apps/` e `packages/`
 - [ ] Definir pacote Android
-- [ ] Criar projeto Android compilável
+- [x] Criar projeto Android compilável
 
 ## Fase 1 — MVP Android
 
