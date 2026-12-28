@@ -1,0 +1,7 @@
+[workspace]
+members = ["packages/core"]
+resolver = "2"
+
+[workspace.package]
+license = "GPL-3.0-or-later"
+edition = "2021"

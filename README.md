@@ -28,8 +28,9 @@ Projeto em fase inicial. O foco atual é validar o MVP no Android antes de pensa
 
 ## Arquitetura
 
-- `android/`: aplicativo Android em Kotlin, responsável por permissões, captura nativa e interface.
-- `core-rust/`: núcleo compartilhado em Rust para regras de gravação, buffer e organização dos arquivos.
+- `apps/android/`: aplicativo Android em Kotlin, responsável por permissões, captura nativa e interface.
+- `apps/desktop/`: aplicativo desktop futuro para Windows, Linux e macOS.
+- `packages/core/`: núcleo compartilhado em Rust para regras de gravação, buffer e organização dos arquivos.
 - `docs/`: decisões técnicas e roadmap.
 
 Detalhes em [docs/arquitetura.md](docs/arquitetura.md) e [docs/roadmap.md](docs/roadmap.md).

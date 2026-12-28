@@ -4,9 +4,20 @@
 
 Começar pelo Android. Nada de abstração multiplataforma antes de o gravador funcionar bem em um aparelho real.
 
+## Estrutura do monorepo
+
+```text
+apps/
+  android/      aplicativo Android
+  desktop/      aplicativo desktop futuro
+packages/
+  core/         núcleo Rust compartilhado
+docs/           decisões e roadmap
+```
+
 ## Camadas
 
-### Android (Kotlin)
+### `apps/android` (Kotlin)
 
 Responsável pelo que só o Android pode fazer:
 
@@ -17,7 +28,7 @@ Responsável pelo que só o Android pode fazer:
 - Exibir controles e o botão flutuante
 - Salvar o vídeo na galeria/armazenamento do usuário
 
-### Núcleo (Rust)
+### `packages/core` (Rust)
 
 Responsável pelas regras que poderão ser reaproveitadas depois:
 

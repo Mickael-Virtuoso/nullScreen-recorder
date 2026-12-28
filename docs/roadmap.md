@@ -4,7 +4,8 @@
 
 - [x] Nome de trabalho: nullScreen
 - [x] Licença: GPL-3.0-or-later
-- [ ] Criar repositório no GitHub
+- [x] Criar repositório no GitHub
+- [x] Organizar o monorepo em `apps/` e `packages/`
 - [ ] Definir pacote Android
 - [ ] Criar projeto Android compilável
 
